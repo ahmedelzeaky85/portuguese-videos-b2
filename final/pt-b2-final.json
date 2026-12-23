@@ -1,0 +1,2866 @@
+{
+ "id": "pt-b2-final",
+ "level": "B2",
+ "revision": "1",
+ "title_en": "Exame final de B2",
+ "title_ar": "امتحان المستوى B2 النهائي",
+ "maxAttempts": 3,
+ "passRatio": 0.7,
+ "windowDays": 7,
+ "take": 20,
+ "productionStatus": "ready",
+ "releaseStatus": "preview_ready",
+ "questionErrors": [],
+ "questions": [
+  {
+   "id": "pt-b2-final-day01-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Quando cheguei à estação, o trem já tinha partido.",
+   "sentencePt": "Quando cheguei à estação, o trem já tinha partido.",
+   "choices": [
+    "إضافة إلى ذلك، ارتفعت التكلفة كثيراً في العام الماضي.",
+    "لم يخبرني أحد أن الموعد تغيّر.",
+    "قبل التوقيع، عليّ أن أتحدث عن السعر.",
+    "عندما وصلت إلى المحطة كان القطار قد رحل بالفعل."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day01",
+   "sourceSentenceId": "pt-b2-day01-s01",
+   "explanationAr": "«Quando cheguei à estação, o trem já tinha partido.» معناها «عندما وصلت إلى المحطة كان القطار قد رحل بالفعل.»."
+  },
+  {
+   "id": "pt-b2-final-day01-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Naquela época, ele já ____ em três países.",
+   "sentencePt": "Naquela época, ele já ____ em três países.",
+   "choices": [
+    "teria trabalhado",
+    "tinha trabalhado",
+    "trabalhou",
+    "trabalhava"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day01",
+   "sourceSentenceId": "pt-b2-day01-s10",
+   "explanationAr": "«Naquela época, ele já tinha trabalhado em três países.» — الكلمة الصحيحة هي «tinha trabalhado»."
+  },
+  {
+   "id": "pt-b2-final-day01-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ele não tinha dormido bem, ____ estava tão calado.",
+   "sentencePt": "Ele não tinha dormido bem, ____ estava tão calado.",
+   "choices": [
+    "porque",
+    "enquanto",
+    "porém",
+    "por isso"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day01",
+   "sourceSentenceId": "pt-b2-day01-s05",
+   "explanationAr": "«Ele não tinha dormido bem, por isso estava tão calado.» — الكلمة الصحيحة هي «por isso»."
+  },
+  {
+   "id": "pt-b2-final-day01-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Quando o vi, percebi que já o tinha visto em outro lugar.",
+   "sentencePt": "Quando o vi, percebi que já o tinha visto em outro lugar.",
+   "choices": [
+    "أوافق. التأخير كان خطئي، وأنا أتحمّله.",
+    "عندما رأيته أدركت أنني كنت قد رأيته في مكان آخر.",
+    "ليس مؤكداً أن السعر يشمل التوصيل.",
+    "خرج أبكر لأنه كان لديه موعد."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day01",
+   "sourceSentenceId": "pt-b2-day01-s06",
+   "explanationAr": "«Quando o vi, percebi que já o tinha visto em outro lugar.» معناها «عندما رأيته أدركت أنني كنت قد رأيته في مكان آخر.»."
+  },
+  {
+   "id": "pt-b2-final-day01-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ela disse que nunca tinha visto o mar antes daquela viagem.",
+   "sentencePt": "Ela disse que nunca tinha visto o mar antes daquela viagem.",
+   "choices": [
+    "إذن ربما علينا أن نلغي الرحلة.",
+    "قالت إنها لم تكن قد رأت البحر قبل تلك الرحلة.",
+    "لو انتظرت يوماً آخر لرأيت النتيجة.",
+    "وإن ذهبنا بالحافلة واستأجرنا سيارة هناك؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day01",
+   "sourceSentenceId": "pt-b2-day01-s02",
+   "explanationAr": "«Ela disse que nunca tinha visto o mar antes daquela viagem.» معناها «قالت إنها لم تكن قد رأت البحر قبل تلك الرحلة.»."
+  },
+  {
+   "id": "pt-b2-final-day02-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Quero que você me conte tudo quando chegar.",
+   "sentencePt": "Quero que você me conte tudo quando chegar.",
+   "choices": [
+    "العميل الذي انتهى عقده لم يردّ بعد.",
+    "ضع هذا هنا ولا تحرّك شيئاً بعد ذلك.",
+    "شكراً على انتباهكم. يمكننا الانتقال إلى الأسئلة.",
+    "أريد أن تحكي لي كل شيء عندما تصل."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day02",
+   "sourceSentenceId": "pt-b2-day02-s03",
+   "explanationAr": "«Quero que você me conte tudo quando chegar.» معناها «أريد أن تحكي لي كل شيء عندما تصل.»."
+  },
+  {
+   "id": "pt-b2-final-day02-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Espero que eles não se ____ outra vez.",
+   "sentencePt": "Espero que eles não se ____ outra vez.",
+   "choices": [
+    "atrasam",
+    "atrasariam",
+    "atrasaram",
+    "atrasem"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day02",
+   "sourceSentenceId": "pt-b2-day02-s04",
+   "explanationAr": "«Espero que eles não se atrasem outra vez.» — الكلمة الصحيحة هي «atrasem»."
+  },
+  {
+   "id": "pt-b2-final-day02-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Prefiro que a gente combine tudo por mensagem.",
+   "sentencePt": "Prefiro que a gente combine tudo por mensagem.",
+   "choices": [
+    "أفضّل أن نتفق على كل شيء بالرسائل.",
+    "ما مشكلتك بالتحديد؟",
+    "ما زال من عرفتهم في تلك الرحلة يكتبون إليّ.",
+    "أنا على استعداد لتقديم أي توضيح."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day02",
+   "sourceSentenceId": "pt-b2-day02-s06",
+   "explanationAr": "«Prefiro que a gente combine tudo por mensagem.» معناها «أفضّل أن نتفق على كل شيء بالرسائل.»."
+  },
+  {
+   "id": "pt-b2-final-day02-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Espero que ____ tudo certo amanhã.",
+   "sentencePt": "Espero que ____ tudo certo amanhã.",
+   "choices": [
+    "daria",
+    "dá",
+    "deu",
+    "dê"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day02",
+   "sourceSentenceId": "pt-b2-day02-s10",
+   "explanationAr": "«Espero que dê tudo certo amanhã.» — الكلمة الصحيحة هي «dê»."
+  },
+  {
+   "id": "pt-b2-final-day02-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Espero que você consiga o emprego.",
+   "sentencePt": "Espero que você consiga o emprego.",
+   "choices": [
+    "أنا سعيد لأنك جئت.",
+    "قبل أن يفوت الوقت، لنتحدث معه.",
+    "لو كان قد درس، لنجح في الامتحان.",
+    "أتمنى أن تحصل على الوظيفة."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day02",
+   "sourceSentenceId": "pt-b2-day02-s01",
+   "explanationAr": "«Espero que você consiga o emprego.» معناها «أتمنى أن تحصل على الوظيفة.»."
+  },
+  {
+   "id": "pt-b2-final-day03-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Tenho medo de que ela desista no meio do caminho.",
+   "sentencePt": "Tenho medo de que ela desista no meio do caminho.",
+   "choices": [
+    "أخشى أن تستسلم في منتصف الطريق.",
+    "ما كنت لأقول ذلك لو علمت أنها كانت هناك.",
+    "لنأتِ إلى المهم.",
+    "وتظنون أن نظاماً يحل ذلك؟"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day03",
+   "sourceSentenceId": "pt-b2-day03-s04",
+   "explanationAr": "«Tenho medo de que ela desista no meio do caminho.» معناها «أخشى أن تستسلم في منتصف الطريق.»."
+  },
+  {
+   "id": "pt-b2-final-day03-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Fico feliz que você ____.",
+   "sentencePt": "Fico feliz que você ____.",
+   "choices": [
+    "teria vindo",
+    "tenha vindo",
+    "veio",
+    "vinha"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day03",
+   "sourceSentenceId": "pt-b2-day03-s02",
+   "explanationAr": "«Fico feliz que você tenha vindo.» — الكلمة الصحيحة هي «tenha vindo»."
+  },
+  {
+   "id": "pt-b2-final-day03-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Me preocupa que você dirija sozinho à noite.",
+   "sentencePt": "Me preocupa que você dirija sozinho à noite.",
+   "choices": [
+    "كل ما كنت أحتاجه كان هناك.",
+    "يقلقني أن تقود وحدك في الليل.",
+    "أعجبني. فريق واحد، شهر، ونراجع معاً.",
+    "كان سيشتري السيارة لو حصل على القرض."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day03",
+   "sourceSentenceId": "pt-b2-day03-s09",
+   "explanationAr": "«Me preocupa que você dirija sozinho à noite.» معناها «يقلقني أن تقود وحدك في الليل.»."
+  },
+  {
+   "id": "pt-b2-final-day03-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "É estranho que ele ____ não tenha respondido.",
+   "sentencePt": "É estranho que ele ____ não tenha respondido.",
+   "choices": [
+    "nunca",
+    "sempre",
+    "já",
+    "ainda"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day03",
+   "sourceSentenceId": "pt-b2-day03-s07",
+   "explanationAr": "«É estranho que ele ainda não tenha respondido.» — الكلمة الصحيحة هي «ainda»."
+  },
+  {
+   "id": "pt-b2-final-day03-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Me incomoda que ele fale alto no telefone.",
+   "sentencePt": "Me incomoda que ele fale alto no telefone.",
+   "choices": [
+    "أصرّ على أن يفعل كل شيء بنفسه.",
+    "يزعجني أنه يتحدّث بصوت عالٍ في الهاتف.",
+    "كان لا بد أن يطرحه أحد.",
+    "ومن يعمل ليلاً؟ هل يستمر في تقاضي البدل؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day03",
+   "sourceSentenceId": "pt-b2-day03-s01",
+   "explanationAr": "«Me incomoda que ele fale alto no telefone.» معناها «يزعجني أنه يتحدّث بصوت عالٍ في الهاتف.»."
+  },
+  {
+   "id": "pt-b2-final-day04-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Talvez ele ____ antes do meio-dia.",
+   "sentencePt": "Talvez ele ____ antes do meio-dia.",
+   "choices": [
+    "chegou",
+    "chegue",
+    "chegaria",
+    "chega"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day04",
+   "sourceSentenceId": "pt-b2-day04-s01",
+   "explanationAr": "«Talvez ele chegue antes do meio-dia.» — الكلمة الصحيحة هي «chegue»."
+  },
+  {
+   "id": "pt-b2-final-day04-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Tenho certeza de que ele vai conseguir.",
+   "sentencePt": "Tenho certeza de que ele vai conseguir.",
+   "choices": [
+    "أنا متأكد أنه سينجح.",
+    "مع أن السعر ارتفع، فإن الطلب مستمر.",
+    "ومن يعمل ليلاً؟ هل يستمر في تقاضي البدل؟",
+    "كنا قد اتفقنا على كل شيء قبل أن يبدأ الاجتماع."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day04",
+   "sourceSentenceId": "pt-b2-day04-s07",
+   "explanationAr": "«Tenho certeza de que ele vai conseguir.» معناها «أنا متأكد أنه سينجح.»."
+  },
+  {
+   "id": "pt-b2-final-day04-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Talvez seja melhor falar com o gerente.",
+   "sentencePt": "Talvez seja melhor falar com o gerente.",
+   "choices": [
+    "لو كنت أخبرتني لما خرجت.",
+    "أجابت بأنها لا تعرف شيئاً.",
+    "قبل التوقيع، عليّ أن أتحدث عن السعر.",
+    "ربما من الأفضل أن نتحدّث مع المدير."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day04",
+   "sourceSentenceId": "pt-b2-day04-s09",
+   "explanationAr": "«Talvez seja melhor falar com o gerente.» معناها «ربما من الأفضل أن نتحدّث مع المدير.»."
+  },
+  {
+   "id": "pt-b2-final-day04-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Duvido que ela aceite essa proposta.",
+   "sentencePt": "Duvido que ela aceite essa proposta.",
+   "choices": [
+    "أشك في أن تقبل هذا العرض.",
+    "وأنا أقضي ساعتين يومياً في الزحام عندما أذهب.",
+    "ما كان شيء من هذا ليحدث لو كنت هنا.",
+    "قالوا إن الدفعة ستُصرف يوم الجمعة."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day04",
+   "sourceSentenceId": "pt-b2-day04-s03",
+   "explanationAr": "«Duvido que ela aceite essa proposta.» معناها «أشك في أن تقبل هذا العرض.»."
+  },
+  {
+   "id": "pt-b2-final-day04-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Acho ____ que o trem saia no horário com essa chuva.",
+   "sentencePt": "Acho ____ que o trem saia no horário com essa chuva.",
+   "choices": [
+    "possível",
+    "certo",
+    "difícil",
+    "fácil"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day04",
+   "sourceSentenceId": "pt-b2-day04-s10",
+   "explanationAr": "«Acho difícil que o trem saia no horário com essa chuva.» — الكلمة الصحيحة هي «difícil»."
+  },
+  {
+   "id": "pt-b2-final-day05-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não os deixe esperando na porta.",
+   "sentencePt": "Não os deixe esperando na porta.",
+   "choices": [
+    "إن كان الاقتراح واضحاً فسيقبلون. أكتبه اليوم وأرسله لك.",
+    "اتفقنا. أبدأ أنا: تقرير نوفمبر خرج برقمين خاطئين.",
+    "الفريق تأثّر فعلاً. كثيرون رتّبوا أمورهم على أساس ذلك التاريخ.",
+    "لا تدعهم ينتظرون عند الباب."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day05",
+   "sourceSentenceId": "pt-b2-day05-s07",
+   "explanationAr": "«Não os deixe esperando na porta.» معناها «لا تدعهم ينتظرون عند الباب.»."
+  },
+  {
+   "id": "pt-b2-final-day05-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Leve-a ao médico ainda hoje.",
+   "sentencePt": "Leve-a ao médico ainda hoje.",
+   "choices": [
+    "كنا سننتهي أمس لو لم تنسَ الأوراق.",
+    "خذها إلى الطبيب اليوم.",
+    "بمجرد أن يُوقّع العقد، نبدأ العمل.",
+    "حضرت الاجتماع كله دون أن أقول شيئاً."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day05",
+   "sourceSentenceId": "pt-b2-day05-s04",
+   "explanationAr": "«Leve-a ao médico ainda hoje.» معناها «خذها إلى الطبيب اليوم.»."
+  },
+  {
+   "id": "pt-b2-final-day05-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Entregue-o na recepção, por favor.",
+   "sentencePt": "Entregue-o na recepção, por favor.",
+   "choices": [
+    "أتمنى أن تكون الشقة الجديدة أكثر إضاءة.",
+    "قبل أن أبدأ، أودّ أن أشكر حضوركم جميعاً.",
+    "سلّمه في الاستقبال، من فضلك.",
+    "من الجيد أن لدينا وقتاً للحديث."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day05",
+   "sourceSentenceId": "pt-b2-day05-s06",
+   "explanationAr": "«Entregue-o na recepção, por favor.» معناها «سلّمه في الاستقبال، من فضلك.»."
+  },
+  {
+   "id": "pt-b2-final-day05-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ digam o que decidiram até sexta.",
+   "sentencePt": "____ digam o que decidiram até sexta.",
+   "choices": [
+    "Te",
+    "Lhe",
+    "Me",
+    "Se"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day05",
+   "sourceSentenceId": "pt-b2-day05-s10",
+   "explanationAr": "«Me digam o que decidiram até sexta.» — الكلمة الصحيحة هي «Me»."
+  },
+  {
+   "id": "pt-b2-final-day05-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não ____ preocupe com isso agora.",
+   "sentencePt": "Não ____ preocupe com isso agora.",
+   "choices": [
+    "te",
+    "lhe",
+    "se",
+    "me"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day05",
+   "sourceSentenceId": "pt-b2-day05-s03",
+   "explanationAr": "«Não se preocupe com isso agora.» — الكلمة الصحيحة هي «se»."
+  },
+  {
+   "id": "pt-b2-final-day06-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Que alívio. Então o plano continua ____.",
+   "sentencePt": "Que alívio. Então o plano continua ____.",
+   "choices": [
+    "atrasado",
+    "de pé",
+    "cancelado",
+    "em dúvida"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day06",
+   "sourceSentenceId": "pt-b2-day06-s27",
+   "explanationAr": "«Que alívio. Então o plano continua de pé.» — الكلمة الصحيحة هي «de pé»."
+  },
+  {
+   "id": "pt-b2-final-day06-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "É uma pena que a gente tenha deixado para a última hora.",
+   "sentencePt": "É uma pena que a gente tenha deixado para a última hora.",
+   "choices": [
+    "ماذا قالوا بالتحديد؟",
+    "بهذا أقنع الفريق.",
+    "الثالث هو الأصعب: عندما نخطئ، نخبر قبل أن يسأل أحد.",
+    "من المؤسف أننا تركناه إلى آخر لحظة."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day06",
+   "sourceSentenceId": "pt-b2-day06-s15",
+   "explanationAr": "«É uma pena que a gente tenha deixado para a última hora.» معناها «من المؤسف أننا تركناه إلى آخر لحظة.»."
+  },
+  {
+   "id": "pt-b2-final-day06-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "O carro que eu tinha reservado ____. Não têm outro para amanhã.",
+   "sentencePt": "O carro que eu tinha reservado ____. Não têm outro para amanhã.",
+   "choices": [
+    "quebrou",
+    "foi roubado",
+    "sumiu",
+    "atrasou"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day06",
+   "sourceSentenceId": "pt-b2-day06-s09",
+   "explanationAr": "«O carro que eu tinha reservado quebrou. Não têm outro para amanhã.» — الكلمة الصحيحة هي «quebrou»."
+  },
+  {
+   "id": "pt-b2-final-day06-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Assim que você confirmar, eu aviso o hotel que chegamos mais tarde.",
+   "sentencePt": "Assim que você confirmar, eu aviso o hotel que chegamos mais tarde.",
+   "choices": [
+    "ما قلته أمس غيّر رأيي.",
+    "سيكون. لكن هذا ما يفصل المورّد عن الشريك.",
+    "بمجرد أن تؤكد، سأخبر الفندق أننا سنصل متأخرين.",
+    "والثلاثة الأخرى في البيت، مع اجتماع قصير كل صباح."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day06",
+   "sourceSentenceId": "pt-b2-day06-s25",
+   "explanationAr": "«Assim que você confirmar, eu aviso o hotel que chegamos mais tarde.» معناها «بمجرد أن تؤكد، سأخبر الفندق أننا سنصل متأخرين.»."
+  },
+  {
+   "id": "pt-b2-final-day06-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não quero que a gente comece a brigar por isso.",
+   "sentencePt": "Não quero que a gente comece a brigar por isso.",
+   "choices": [
+    "لا يزال هذا الموضوع يُتحدَّث عنه كثيراً في الشركة.",
+    "لا أريد أن نبدأ الشجار بسبب هذا.",
+    "كنت أريدك أن تأتي معي.",
+    "بهذا أستطيع أن أقدّمه للإدارة."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day06",
+   "sourceSentenceId": "pt-b2-day06-s17",
+   "explanationAr": "«Não quero que a gente comece a brigar por isso.» معناها «لا أريد أن نبدأ الشجار بسبب هذا.»."
+  },
+  {
+   "id": "pt-b2-final-day07-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Eu queria que você viesse comigo.",
+   "sentencePt": "Eu queria que você viesse comigo.",
+   "choices": [
+    "وإن ذهبنا بالحافلة واستأجرنا سيارة هناك؟",
+    "نعم. ولم يعتذر لهم أحد حتى الآن.",
+    "إذن المشكلة ليست المكتب. المشكلة أن لا أحد اتفق على قواعد.",
+    "كنت أريدك أن تأتي معي."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day07",
+   "sourceSentenceId": "pt-b2-day07-s01",
+   "explanationAr": "«Eu queria que você viesse comigo.» معناها «كنت أريدك أن تأتي معي.»."
+  },
+  {
+   "id": "pt-b2-final-day07-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A gente pediu que eles confirmassem por escrito.",
+   "sentencePt": "A gente pediu que eles confirmassem por escrito.",
+   "choices": [
+    "أنجزنا نعم. لكن الموظفين الجدد لم يتعلموا شيئاً.",
+    "قل لي الحقيقة حتى لو آلمت.",
+    "طلبنا منهم أن يؤكدوا كتابةً.",
+    "سلّمه في الاستقبال، من فضلك."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day07",
+   "sourceSentenceId": "pt-b2-day07-s08",
+   "explanationAr": "«A gente pediu que eles confirmassem por escrito.» معناها «طلبنا منهم أن يؤكدوا كتابةً.»."
+  },
+  {
+   "id": "pt-b2-final-day07-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Eu preferia que você não ____ disso agora.",
+   "sentencePt": "Eu preferia que você não ____ disso agora.",
+   "choices": [
+    "falou",
+    "falasse",
+    "fala",
+    "falaria"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day07",
+   "sourceSentenceId": "pt-b2-day07-s04",
+   "explanationAr": "«Eu preferia que você não falasse disso agora.» — الكلمة الصحيحة هي «falasse»."
+  },
+  {
+   "id": "pt-b2-final-day07-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ele queria que a gente ficasse até o fim.",
+   "sentencePt": "Ele queria que a gente ficasse até o fim.",
+   "choices": [
+    "ربما توجد شركة تأجير أخرى مفتوحة يوم السبت.",
+    "أترك المستند معكم لتقرؤوه على راحتكم.",
+    "كان يريد أن نبقى حتى النهاية.",
+    "لهذا بالضبط. نحن لا ننسى."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day07",
+   "sourceSentenceId": "pt-b2-day07-s05",
+   "explanationAr": "«Ele queria que a gente ficasse até o fim.» معناها «كان يريد أن نبقى حتى النهاية.»."
+  },
+  {
+   "id": "pt-b2-final-day07-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não era necessário que você ____ tão cedo.",
+   "sentencePt": "Não era necessário que você ____ tão cedo.",
+   "choices": [
+    "vinha",
+    "veio",
+    "viria",
+    "viesse"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day07",
+   "sourceSentenceId": "pt-b2-day07-s10",
+   "explanationAr": "«Não era necessário que você viesse tão cedo.» — الكلمة الصحيحة هي «viesse»."
+  },
+  {
+   "id": "pt-b2-final-day08-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A gente teria terminado ontem se você não tivesse esquecido os documentos.",
+   "sentencePt": "A gente teria terminado ontem se você não tivesse esquecido os documentos.",
+   "choices": [
+    "انتهى بي الأمر إلى قبول عرضهم.",
+    "كنا سننتهي أمس لو لم تنسَ الأوراق.",
+    "من الغريب أنه لم يردّ بعد.",
+    "إذن نتفق: فريق تجريبي، شهر، ومراجعة مفتوحة."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day08",
+   "sourceSentenceId": "pt-b2-day08-s10",
+   "explanationAr": "«A gente teria terminado ontem se você não tivesse esquecido os documentos.» معناها «كنا سننتهي أمس لو لم تنسَ الأوراق.»."
+  },
+  {
+   "id": "pt-b2-final-day08-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se eu tivesse sabido, teria chegado mais cedo.",
+   "sentencePt": "Se eu tivesse sabido, teria chegado mais cedo.",
+   "choices": [
+    "لا أريد أن تقلق بشأن ذلك.",
+    "لا تدعهم ينتظرون عند الباب.",
+    "لو كنت علمت لجئت أبكر.",
+    "القرار يعتمد على ما يردّ به العميل."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day08",
+   "sourceSentenceId": "pt-b2-day08-s01",
+   "explanationAr": "«Se eu tivesse sabido, teria chegado mais cedo.» معناها «لو كنت علمت لجئت أبكر.»."
+  },
+  {
+   "id": "pt-b2-final-day08-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Se não ____, a gente teria ido à praia.",
+   "sentencePt": "Se não ____, a gente teria ido à praia.",
+   "choices": [
+    "tivesse chovido",
+    "choveu",
+    "chovesse",
+    "tinha chovido"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day08",
+   "sourceSentenceId": "pt-b2-day08-s04",
+   "explanationAr": "«Se não tivesse chovido, a gente teria ido à praia.» — الكلمة الصحيحة هي «tivesse chovido»."
+  },
+  {
+   "id": "pt-b2-final-day08-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ele teria comprado o carro se tivesse conseguido o empréstimo.",
+   "sentencePt": "Ele teria comprado o carro se tivesse conseguido o empréstimo.",
+   "choices": [
+    "خرج أبكر لأنه كان لديه موعد.",
+    "معك حق في ذلك. ساعتان كثير.",
+    "لا يزال هذا الموضوع يُتحدَّث عنه كثيراً في الشركة.",
+    "كان سيشتري السيارة لو حصل على القرض."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day08",
+   "sourceSentenceId": "pt-b2-day08-s05",
+   "explanationAr": "«Ele teria comprado o carro se tivesse conseguido o empréstimo.» معناها «كان سيشتري السيارة لو حصل على القرض.»."
+  },
+  {
+   "id": "pt-b2-final-day08-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Nada disso ____ se eu estivesse aqui.",
+   "sentencePt": "Nada disso ____ se eu estivesse aqui.",
+   "choices": [
+    "tinha acontecido",
+    "acontecesse",
+    "aconteceu",
+    "teria acontecido"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day08",
+   "sourceSentenceId": "pt-b2-day08-s07",
+   "explanationAr": "«Nada disso teria acontecido se eu estivesse aqui.» — الكلمة الصحيحة هي «teria acontecido»."
+  },
+  {
+   "id": "pt-b2-final-day09-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "A ponte está ____ há dois meses.",
+   "sentencePt": "A ponte está ____ há dois meses.",
+   "choices": [
+    "sendo reparada",
+    "reparando",
+    "reparada",
+    "a reparar"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day09",
+   "sourceSentenceId": "pt-b2-day09-s03",
+   "explanationAr": "«A ponte está sendo reparada há dois meses.» — الكلمة الصحيحة هي «sendo reparada»."
+  },
+  {
+   "id": "pt-b2-final-day09-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ainda não ____ a causa do incêndio.",
+   "sentencePt": "Ainda não ____ a causa do incêndio.",
+   "choices": [
+    "se sabia",
+    "se saberá",
+    "se sabe",
+    "se soube"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day09",
+   "sourceSentenceId": "pt-b2-day09-s08",
+   "explanationAr": "«Ainda não se sabe a causa do incêndio.» — الكلمة الصحيحة هي «se sabe»."
+  },
+  {
+   "id": "pt-b2-final-day09-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O prédio foi construído em 1970.",
+   "sentencePt": "O prédio foi construído em 1970.",
+   "choices": [
+    "لم يُحسم بعد من سيقود المشروع.",
+    "بينما أُعدّ العشاء، رتّب أنت الطاولة.",
+    "أوقّع. والثالث؟",
+    "بُني المبنى عام 1970."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day09",
+   "sourceSentenceId": "pt-b2-day09-s01",
+   "explanationAr": "«O prédio foi construído em 1970.» معناها «بُني المبنى عام 1970.»."
+  },
+  {
+   "id": "pt-b2-final-day09-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A reunião foi cancelada por falta de quórum.",
+   "sentencePt": "A reunião foi cancelada por falta de quórum.",
+   "choices": [
+    "نادِها باسمها، فهي تحب ذلك.",
+    "لنقدّم اقتراحاً مشتركاً إذن.",
+    "على الأرجح هم يعرفون بالتغيير.",
+    "أُلغيت الجلسة لعدم اكتمال النصاب."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day09",
+   "sourceSentenceId": "pt-b2-day09-s07",
+   "explanationAr": "«A reunião foi cancelada por falta de quórum.» معناها «أُلغيت الجلسة لعدم اكتمال النصاب.»."
+  },
+  {
+   "id": "pt-b2-final-day09-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Vende-se carro em bom estado.",
+   "sentencePt": "Vende-se carro em bom estado.",
+   "choices": [
+    "لو عرفنا من قبل، لما وقّعنا.",
+    "حينها نحدد اجتماعاً معهم ونعرض الأرقام.",
+    "سيارة بحالة جيدة للبيع.",
+    "عندما وصلت إلى المحطة كان القطار قد رحل بالفعل."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day09",
+   "sourceSentenceId": "pt-b2-day09-s05",
+   "explanationAr": "«Vende-se carro em bom estado.» معناها «سيارة بحالة جيدة للبيع.»."
+  },
+  {
+   "id": "pt-b2-final-day10-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "As pessoas ____ eu conheci naquela viagem ainda me escrevem.",
+   "sentencePt": "As pessoas ____ eu conheci naquela viagem ainda me escrevem.",
+   "choices": [
+    "que",
+    "onde",
+    "cujo",
+    "quem"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day10",
+   "sourceSentenceId": "pt-b2-day10-s09",
+   "explanationAr": "«As pessoas que eu conheci naquela viagem ainda me escrevem.» — الكلمة الصحيحة هي «que»."
+  },
+  {
+   "id": "pt-b2-final-day10-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "É isso ____ eu tentei explicar.",
+   "sentencePt": "É isso ____ eu tentei explicar.",
+   "choices": [
+    "quem",
+    "o que",
+    "onde",
+    "que"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day10",
+   "sourceSentenceId": "pt-b2-day10-s04",
+   "explanationAr": "«É isso o que eu tentei explicar.» — الكلمة الصحيحة هي «o que»."
+  },
+  {
+   "id": "pt-b2-final-day10-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Aquele que chegou primeiro escolhe o lugar.",
+   "sentencePt": "Aquele que chegou primeiro escolhe o lugar.",
+   "choices": [
+    "لم يكن قد نام جيداً، ولهذا كان صامتاً هكذا.",
+    "من يصل أولاً يختار مكانه.",
+    "كنت أريدك أن تأتي معي.",
+    "قد ينجح ذلك. دعني أرى المواعيد."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day10",
+   "sourceSentenceId": "pt-b2-day10-s02",
+   "explanationAr": "«Aquele que chegou primeiro escolhe o lugar.» معناها «من يصل أولاً يختار مكانه.»."
+  },
+  {
+   "id": "pt-b2-final-day10-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O motivo pelo qual ele saiu nunca ficou claro.",
+   "sentencePt": "O motivo pelo qual ele saiu nunca ficou claro.",
+   "choices": [
+    "السبب الذي رحل من أجله لم يتضح قط.",
+    "بينما أُعدّ العشاء، رتّب أنت الطاولة.",
+    "لا أريد أن تقلق بشأن ذلك.",
+    "أريد من يساعدني في الانتقال."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day10",
+   "sourceSentenceId": "pt-b2-day10-s07",
+   "explanationAr": "«O motivo pelo qual ele saiu nunca ficou claro.» معناها «السبب الذي رحل من أجله لم يتضح قط.»."
+  },
+  {
+   "id": "pt-b2-final-day10-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O que eu mais queria era descansar.",
+   "sentencePt": "O que eu mais queria era descansar.",
+   "choices": [
+    "رائع. والسيارة، هل أكّدت؟",
+    "لم أكن أريد شيئاً أكثر من الراحة.",
+    "ولا أحد مضطر لتحمّل الزحام خمسة أيام.",
+    "بهذا أقنع الفريق."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day10",
+   "sourceSentenceId": "pt-b2-day10-s01",
+   "explanationAr": "«O que eu mais queria era descansar.» معناها «لم أكن أريد شيئاً أكثر من الراحة.»."
+  },
+  {
+   "id": "pt-b2-final-day11-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Procuro um livro que ____ isso de forma simples.",
+   "sentencePt": "Procuro um livro que ____ isso de forma simples.",
+   "choices": [
+    "explicou",
+    "explicaria",
+    "explica",
+    "explique"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day11",
+   "sourceSentenceId": "pt-b2-day11-s06",
+   "explanationAr": "«Procuro um livro que explique isso de forma simples.» — الكلمة الصحيحة هي «explique»."
+  },
+  {
+   "id": "pt-b2-final-day11-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Procuro alguém que fale português.",
+   "sentencePt": "Procuro alguém que fale português.",
+   "choices": [
+    "بمجرد أن يُوقّع العقد، نبدأ العمل.",
+    "جيد. أبدأ أنا: يومان ثابتان في المكتب، الثلاثاء والخميس.",
+    "أنا متأكد أنه سينجح.",
+    "أبحث عن شخص يتحدث البرتغالية."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day11",
+   "sourceSentenceId": "pt-b2-day11-s01",
+   "explanationAr": "«Procuro alguém que fale português.» معناها «أبحث عن شخص يتحدث البرتغالية.»."
+  },
+  {
+   "id": "pt-b2-final-day11-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Quero alguém que me ajude com a mudança.",
+   "sentencePt": "Quero alguém que me ajude com a mudança.",
+   "choices": [
+    "كنا قد اتفقنا على كل شيء قبل أن يبدأ الاجتماع.",
+    "أجابت بأنها لا تعرف شيئاً.",
+    "أريد من يساعدني في الانتقال.",
+    "يقلقني أن تقود وحدك في الليل."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day11",
+   "sourceSentenceId": "pt-b2-day11-s07",
+   "explanationAr": "«Quero alguém que me ajude com a mudança.» معناها «أريد من يساعدني في الانتقال.»."
+  },
+  {
+   "id": "pt-b2-final-day11-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Preciso de um curso que me prepare para o exame.",
+   "sentencePt": "Preciso de um curso que me prepare para o exame.",
+   "choices": [
+    "سأنتظر حتى تقرر.",
+    "وعدوا بأربعة أسابيع.",
+    "أوافقك في كل شيء تقريباً.",
+    "أحتاج دورة تؤهلني للامتحان."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day11",
+   "sourceSentenceId": "pt-b2-day11-s03",
+   "explanationAr": "«Preciso de um curso que me prepare para o exame.» معناها «أحتاج دورة تؤهلني للامتحان.»."
+  },
+  {
+   "id": "pt-b2-final-day11-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não conheço ninguém que ____ fazer isso.",
+   "sentencePt": "Não conheço ninguém que ____ fazer isso.",
+   "choices": [
+    "soube",
+    "sabe",
+    "saberia",
+    "saiba"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day11",
+   "sourceSentenceId": "pt-b2-day11-s04",
+   "explanationAr": "«Não conheço ninguém que saiba fazer isso.» — الكلمة الصحيحة هي «saiba»."
+  },
+  {
+   "id": "pt-b2-final-day12-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Tenho os números dos dois anos. A entrega subiu ____.",
+   "sentencePt": "Tenho os números dos dois anos. A entrega subiu ____.",
+   "choices": [
+    "oito por cento",
+    "trinta por cento",
+    "dezoito por cento",
+    "cinquenta por cento"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day12",
+   "sourceSentenceId": "pt-b2-day12-s28",
+   "explanationAr": "«Tenho os números dos dois anos. A entrega subiu dezoito por cento.» — الكلمة الصحيحة هي «dezoito por cento»."
+  },
+  {
+   "id": "pt-b2-final-day12-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Discordo. Nos dois anos em casa a gente entregou mais, não menos.",
+   "sentencePt": "Discordo. Nos dois anos em casa a gente entregou mais, não menos.",
+   "choices": [
+    "لو كنت علمت لجئت أبكر.",
+    "وإن ذهبنا بالحافلة واستأجرنا سيارة هناك؟",
+    "لا أوافق. في السنتين من المنزل أنجزنا أكثر لا أقل.",
+    "كان لا بد أن يطرحه أحد."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day12",
+   "sourceSentenceId": "pt-b2-day12-s04",
+   "explanationAr": "«Discordo. Nos dois anos em casa a gente entregou mais, não menos.» معناها «لا أوافق. في السنتين من المنزل أنجزنا أكثر لا أقل.»."
+  },
+  {
+   "id": "pt-b2-final-day12-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Isso resolve o problema dos novos. Eles aprendem nas ____.",
+   "sentencePt": "Isso resolve o problema dos novos. Eles aprendem nas ____.",
+   "choices": [
+    "sextas",
+    "todos os dias",
+    "terças e quintas",
+    "segundas e quartas"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day12",
+   "sourceSentenceId": "pt-b2-day12-s18",
+   "explanationAr": "«Isso resolve o problema dos novos. Eles aprendem nas terças e quintas.» — الكلمة الصحيحة هي «terças e quintas»."
+  },
+  {
+   "id": "pt-b2-final-day12-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Então o problema não é o escritório. É que ninguém combinou regras.",
+   "sentencePt": "Então o problema não é o escritório. É que ninguém combinou regras.",
+   "choices": [
+    "كنت قد أنهيت التقرير عندما طلب المدير التعديلات.",
+    "إذن المشكلة ليست المكتب. المشكلة أن لا أحد اتفق على قواعد.",
+    "طلبت مني أن أنتظر قليلاً.",
+    "كنت أريدك أن تأتي معي."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day12",
+   "sourceSentenceId": "pt-b2-day12-s13",
+   "explanationAr": "«Então o problema não é o escritório. É que ninguém combinou regras.» معناها «إذن المشكلة ليست المكتب. المشكلة أن لا أحد اتفق على قواعد.»."
+  },
+  {
+   "id": "pt-b2-final-day12-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Proponho: depois das sete, mensagem só se for urgente.",
+   "sentencePt": "Proponho: depois das sete, mensagem só se for urgente.",
+   "choices": [
+    "ليت الطقس يتحسّن حتى السبت.",
+    "تلقّيت عرضاً أرخص بثلاثين بالمئة.",
+    "أقترح: بعد السابعة لا رسائل إلا للضرورة.",
+    "أقبل. وإن طلب العميل تاريخاً لا نستطيع الوفاء به؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day12",
+   "sourceSentenceId": "pt-b2-day12-s21",
+   "explanationAr": "«Proponho: depois das sete, mensagem só se for urgente.» معناها «أقترح: بعد السابعة لا رسائل إلا للضرورة.»."
+  },
+  {
+   "id": "pt-b2-final-day13-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Fico aqui ____ você volte.",
+   "sentencePt": "Fico aqui ____ você volte.",
+   "choices": [
+    "antes que",
+    "até que",
+    "enquanto",
+    "assim que"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day13",
+   "sourceSentenceId": "pt-b2-day13-s07",
+   "explanationAr": "«Fico aqui até que você volte.» — الكلمة الصحيحة هي «até que»."
+  },
+  {
+   "id": "pt-b2-final-day13-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ eu preparo o jantar, você arruma a mesa.",
+   "sentencePt": "____ eu preparo o jantar, você arruma a mesa.",
+   "choices": [
+    "Antes que",
+    "Enquanto",
+    "Até que",
+    "Caso"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day13",
+   "sourceSentenceId": "pt-b2-day13-s04",
+   "explanationAr": "«Enquanto eu preparo o jantar, você arruma a mesa.» — الكلمة الصحيحة هي «Enquanto»."
+  },
+  {
+   "id": "pt-b2-final-day13-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Depois que a gente terminar isso, podemos descansar.",
+   "sentencePt": "Depois que a gente terminar isso, podemos descansar.",
+   "choices": [
+    "قالت إنها لم تكن قد رأت البحر قبل تلك الرحلة.",
+    "بعد أن ننتهي من هذا، يمكننا أن نرتاح.",
+    "سلّمه في الاستقبال، من فضلك.",
+    "نسي أن يخبر العميل."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day13",
+   "sourceSentenceId": "pt-b2-day13-s05",
+   "explanationAr": "«Depois que a gente terminar isso, podemos descansar.» معناها «بعد أن ننتهي من هذا، يمكننا أن نرتاح.»."
+  },
+  {
+   "id": "pt-b2-final-day13-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Assim que você chegar, me liga.",
+   "sentencePt": "Assim que você chegar, me liga.",
+   "choices": [
+    "أوافق. التأخير كان خطئي، وأنا أتحمّله.",
+    "أريد من يساعدني في الانتقال.",
+    "والثلاثة الأخرى في البيت، مع اجتماع قصير كل صباح.",
+    "بمجرد أن تصل، اتصل بي."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day13",
+   "sourceSentenceId": "pt-b2-day13-s01",
+   "explanationAr": "«Assim que você chegar, me liga.» معناها «بمجرد أن تصل، اتصل بي.»."
+  },
+  {
+   "id": "pt-b2-final-day13-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Assim que o contrato for assinado, começamos a obra.",
+   "sentencePt": "Assim que o contrato for assinado, começamos a obra.",
+   "choices": [
+    "لو عرفنا من قبل، لما وقّعنا.",
+    "بمجرد أن يُوقّع العقد، نبدأ العمل.",
+    "مكتوباً وموقّعاً؟",
+    "إذن اشرح لي لماذا أدفع أكثر."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day13",
+   "sourceSentenceId": "pt-b2-day13-s06",
+   "explanationAr": "«Assim que o contrato for assinado, começamos a obra.» معناها «بمجرد أن يُوقّع العقد، نبدأ العمل.»."
+  },
+  {
+   "id": "pt-b2-final-day14-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ainda que demore, o resultado vai compensar.",
+   "sentencePt": "Ainda que demore, o resultado vai compensar.",
+   "choices": [
+    "حتى لو تأخر، ستكون النتيجة مجزية.",
+    "لا شيء يمكنني فعله الآن.",
+    "لكنت حذّرتك لو أنك طلبت.",
+    "اتفقنا. أبدأ أنا: تقرير نوفمبر خرج برقمين خاطئين."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day14",
+   "sourceSentenceId": "pt-b2-day14-s06",
+   "explanationAr": "«Ainda que demore, o resultado vai compensar.» معناها «حتى لو تأخر، ستكون النتيجة مجزية.»."
+  },
+  {
+   "id": "pt-b2-final-day14-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Mesmo que a gente ____, aprende.",
+   "sentencePt": "Mesmo que a gente ____, aprende.",
+   "choices": [
+    "erra",
+    "erre",
+    "erraria",
+    "errou"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day14",
+   "sourceSentenceId": "pt-b2-day14-s08",
+   "explanationAr": "«Mesmo que a gente erre, aprende.» — الكلمة الصحيحة هي «erre»."
+  },
+  {
+   "id": "pt-b2-final-day14-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Vou tentar, mesmo que ninguém me ajude.",
+   "sentencePt": "Vou tentar, mesmo que ninguém me ajude.",
+   "choices": [
+    "لكان الأمر مختلفاً لو بدأنا أبكر.",
+    "السيارة التي كنت قد حجزتها تعطّلت. ليس لديهم غيرها لغد.",
+    "نحتاج إلى أسبوعين إضافيين.",
+    "سأحاول حتى لو لم يساعدني أحد."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day14",
+   "sourceSentenceId": "pt-b2-day14-s03",
+   "explanationAr": "«Vou tentar, mesmo que ninguém me ajude.» معناها «سأحاول حتى لو لم يساعدني أحد.»."
+  },
+  {
+   "id": "pt-b2-final-day14-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Mesmo que chova, a gente vai.",
+   "sentencePt": "Mesmo que chova, a gente vai.",
+   "choices": [
+    "شكراً لحضوركم. الموضوع هو نظام المواعيد الجديد.",
+    "حتى لو أمطرت، سنذهب.",
+    "ليت الطقس يتحسّن حتى السبت.",
+    "من المؤسف أنهم لا يستطيعون البقاء وقتاً أطول."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day14",
+   "sourceSentenceId": "pt-b2-day14-s01",
+   "explanationAr": "«Mesmo que chova, a gente vai.» معناها «حتى لو أمطرت، سنذهب.»."
+  },
+  {
+   "id": "pt-b2-final-day14-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ seja caro, vale a pena.",
+   "sentencePt": "____ seja caro, vale a pena.",
+   "choices": [
+    "Embora",
+    "Enquanto",
+    "Portanto",
+    "Porque"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day14",
+   "sourceSentenceId": "pt-b2-day14-s02",
+   "explanationAr": "«Embora seja caro, vale a pena.» — الكلمة الصحيحة هي «Embora»."
+  },
+  {
+   "id": "pt-b2-final-day15-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Atrasamos por causa do trânsito, mas chegamos.",
+   "sentencePt": "Atrasamos por causa do trânsito, mas chegamos.",
+   "choices": [
+    "الوقوف ممنوع هنا.",
+    "ما كان شيء من هذا ليحدث لو كنت هنا.",
+    "تأخرنا بسبب الزحام، لكننا وصلنا.",
+    "أوضح أنه كان مريضاً في ذلك اليوم."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day15",
+   "sourceSentenceId": "pt-b2-day15-s10",
+   "explanationAr": "«Atrasamos por causa do trânsito, mas chegamos.» معناها «تأخرنا بسبب الزحام، لكننا وصلنا.»."
+  },
+  {
+   "id": "pt-b2-final-day15-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "O preço subiu, ____ vamos esperar.",
+   "sentencePt": "O preço subiu, ____ vamos esperar.",
+   "choices": [
+    "enquanto",
+    "portanto",
+    "mesmo que",
+    "embora"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day15",
+   "sourceSentenceId": "pt-b2-day15-s04",
+   "explanationAr": "«O preço subiu, portanto vamos esperar.» — الكلمة الصحيحة هي «portanto»."
+  },
+  {
+   "id": "pt-b2-final-day15-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Como o trem atrasou, perdi a consulta.",
+   "sentencePt": "Como o trem atrasou, perdi a consulta.",
+   "choices": [
+    "إن سمح الوقت، نمرّ عليك غداً.",
+    "لأن القطار تأخر، فوّت الموعد.",
+    "لو وصلت أبكر لكان رائعاً.",
+    "وتظنون أن نظاماً يحل ذلك؟"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day15",
+   "sourceSentenceId": "pt-b2-day15-s03",
+   "explanationAr": "«Como o trem atrasou, perdi a consulta.» معناها «لأن القطار تأخر، فوّت الموعد.»."
+  },
+  {
+   "id": "pt-b2-final-day15-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A reunião foi adiada por causa da chuva.",
+   "sentencePt": "A reunião foi adiada por causa da chuva.",
+   "choices": [
+    "إذن نتفق: فريق تجريبي، شهر، ومراجعة مفتوحة.",
+    "نادِها باسمها، فهي تحب ذلك.",
+    "تأجل الاجتماع بسبب المطر.",
+    "عشرة بالمئة لا تحلّ مشكلتي."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day15",
+   "sourceSentenceId": "pt-b2-day15-s02",
+   "explanationAr": "«A reunião foi adiada por causa da chuva.» معناها «تأجل الاجتماع بسبب المطر.»."
+  },
+  {
+   "id": "pt-b2-final-day15-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Isso aconteceu ____ um erro no sistema.",
+   "sentencePt": "Isso aconteceu ____ um erro no sistema.",
+   "choices": [
+    "apesar de",
+    "devido a",
+    "além de",
+    "em vez de"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day15",
+   "sourceSentenceId": "pt-b2-day15-s07",
+   "explanationAr": "«Isso aconteceu devido a um erro no sistema.» — الكلمة الصحيحة هي «devido a»."
+  },
+  {
+   "id": "pt-b2-final-day16-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Prezado senhor, escrevo para solicitar informações.",
+   "sentencePt": "Prezado senhor, escrevo para solicitar informações.",
+   "choices": [
+    "غير أن النتائج تحسّنت.",
+    "حضرة السيد المحترم، أكتب لطلب معلومات.",
+    "هذا بالضبط ما حاولت شرحه.",
+    "إذن كلانا يبدأ اليوم."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day16",
+   "sourceSentenceId": "pt-b2-day16-s01",
+   "explanationAr": "«Prezado senhor, escrevo para solicitar informações.» معناها «حضرة السيد المحترم، أكتب لطلب معلومات.»."
+  },
+  {
+   "id": "pt-b2-final-day16-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Segue ____ o documento solicitado.",
+   "sentencePt": "Segue ____ o documento solicitado.",
+   "choices": [
+    "em mãos",
+    "em anexo",
+    "em dia",
+    "em aberto"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day16",
+   "sourceSentenceId": "pt-b2-day16-s03",
+   "explanationAr": "«Segue em anexo o documento solicitado.» — الكلمة الصحيحة هي «em anexo»."
+  },
+  {
+   "id": "pt-b2-final-day16-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Fico à espera da sua resposta. Atenciosamente.",
+   "sentencePt": "Fico à espera da sua resposta. Atenciosamente.",
+   "choices": [
+    "توقفت عن التدخين العام الماضي.",
+    "بانتظار ردكم. مع أطيب التحيات.",
+    "ضع هذا هنا ولا تحرّك شيئاً بعد ذلك.",
+    "سلّمه في الاستقبال، من فضلك."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day16",
+   "sourceSentenceId": "pt-b2-day16-s10",
+   "explanationAr": "«Fico à espera da sua resposta. Atenciosamente.» معناها «بانتظار ردكم. مع أطيب التحيات.»."
+  },
+  {
+   "id": "pt-b2-final-day16-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ precise de algo mais, por favor me avise.",
+   "sentencePt": "____ precise de algo mais, por favor me avise.",
+   "choices": [
+    "Caso",
+    "Assim que",
+    "Embora",
+    "Enquanto"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day16",
+   "sourceSentenceId": "pt-b2-day16-s09",
+   "explanationAr": "«Caso precise de algo mais, por favor me avise.» — الكلمة الصحيحة هي «Caso»."
+  },
+  {
+   "id": "pt-b2-final-day16-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Fico à disposição para qualquer esclarecimento.",
+   "sentencePt": "Fico à disposição para qualquer esclarecimento.",
+   "choices": [
+    "أشك في أن تقبل هذا العرض.",
+    "ماذا قالوا بالتحديد؟",
+    "أنا على استعداد لتقديم أي توضيح.",
+    "كان سيشتري السيارة لو حصل على القرض."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day16",
+   "sourceSentenceId": "pt-b2-day16-s04",
+   "explanationAr": "«Fico à disposição para qualquer esclarecimento.» معناها «أنا على استعداد لتقديم أي توضيح.»."
+  },
+  {
+   "id": "pt-b2-final-day17-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Não deu bola para o comentário.",
+   "sentencePt": "Não deu bola para o comentário.",
+   "choices": [
+    "وماذا؟ هل هناك مشكلة في الحجز؟",
+    "لا شيء يمكنني فعله الآن.",
+    "أتمنى أن تحصل على الوظيفة.",
+    "لم يُعِر التعليق اهتماماً."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day17",
+   "sourceSentenceId": "pt-b2-day17-s03",
+   "explanationAr": "«Não deu bola para o comentário.» معناها «لم يُعِر التعليق اهتماماً.»."
+  },
+  {
+   "id": "pt-b2-final-day17-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ele caiu na real depois da conversa.",
+   "sentencePt": "Ele caiu na real depois da conversa.",
+   "choices": [
+    "مع أنه يتحدث جيداً، فإنه لا يقنع.",
+    "ماذا قالوا بالتحديد؟",
+    "أدرك الحقيقة بعد الحديث.",
+    "وإن لم ينجح؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day17",
+   "sourceSentenceId": "pt-b2-day17-s02",
+   "explanationAr": "«Ele caiu na real depois da conversa.» معناها «أدرك الحقيقة بعد الحديث.»."
+  },
+  {
+   "id": "pt-b2-final-day17-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Caiu a ficha na hora.",
+   "sentencePt": "Caiu a ficha na hora.",
+   "choices": [
+    "حضرت الاجتماع كله دون أن أقول شيئاً.",
+    "أفضّل أن نتفق على كل شيء بالرسائل.",
+    "أدرك الأمر في الحال.",
+    "لهذا بالضبط. نحن لا ننسى."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day17",
+   "sourceSentenceId": "pt-b2-day17-s07",
+   "explanationAr": "«Caiu a ficha na hora.» معناها «أدرك الأمر في الحال.»."
+  },
+  {
+   "id": "pt-b2-final-day17-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Estou sem tempo, é ____ total.",
+   "sentencePt": "Estou sem tempo, é ____ total.",
+   "choices": [
+    "pausa",
+    "folga",
+    "correria",
+    "calmaria"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day17",
+   "sourceSentenceId": "pt-b2-day17-s05",
+   "explanationAr": "«Estou sem tempo, é correria total.» — الكلمة الصحيحة هي «correria»."
+  },
+  {
+   "id": "pt-b2-final-day17-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não vale a pena ____.",
+   "sentencePt": "Não vale a pena ____.",
+   "choices": [
+    "insistiu",
+    "desistir",
+    "insistir",
+    "insistindo"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day17",
+   "sourceSentenceId": "pt-b2-day17-s10",
+   "explanationAr": "«Não vale a pena insistir.» — الكلمة الصحيحة هي «insistir»."
+  },
+  {
+   "id": "pt-b2-final-day18-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Da última vez, quando mexeram no sistema, saíram ____.",
+   "sentencePt": "Da última vez, quando mexeram no sistema, saíram ____.",
+   "choices": [
+    "três pessoas",
+    "uma pessoa",
+    "dez pessoas",
+    "ninguém"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day18",
+   "sourceSentenceId": "pt-b2-day18-s12",
+   "explanationAr": "«Da última vez, quando mexeram no sistema, saíram três pessoas.» — الكلمة الصحيحة هي «três pessoas»."
+  },
+  {
+   "id": "pt-b2-final-day18-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "As trocas de última hora. No mês passado foram quarenta e três.",
+   "sentencePt": "As trocas de última hora. No mês passado foram quarenta e três.",
+   "choices": [
+    "غُيّر الموعد النهائي دون أن يُبلَّغ أحد.",
+    "سأراجعه قبل الإرسال. رأسان يفكران أفضل.",
+    "التبديلات في اللحظة الأخيرة. الشهر الماضي كانت ثلاثة وأربعين.",
+    "خلاصة القول، بقي نقطتان للإغلاق."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day18",
+   "sourceSentenceId": "pt-b2-day18-s07",
+   "explanationAr": "«As trocas de última hora. No mês passado foram quarenta e três.» معناها «التبديلات في اللحظة الأخيرة. الشهر الماضي كانت ثلاثة وأربعين.»."
+  },
+  {
+   "id": "pt-b2-final-day18-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Vou ser direta: eu acho que isso prepara um corte de pessoal.",
+   "sentencePt": "Vou ser direta: eu acho que isso prepara um corte de pessoal.",
+   "choices": [
+    "سأكون صريحة: أظن أن هذا يهيّئ لتقليص عدد العاملين.",
+    "أجابت بأنها لا تعرف شيئاً.",
+    "عادةً أصل مبكراً أيام الاثنين.",
+    "كنت قد أنهيت التقرير عندما طلب المدير التعديلات."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day18",
+   "sourceSentenceId": "pt-b2-day18-s10",
+   "explanationAr": "«Vou ser direta: eu acho que isso prepara um corte de pessoal.» معناها «سأكون صريحة: أظن أن هذا يهيّئ لتقليص عدد العاملين.»."
+  },
+  {
+   "id": "pt-b2-final-day18-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Gostei. Uma equipe, ____, e revisamos junto.",
+   "sentencePt": "Gostei. Uma equipe, ____, e revisamos junto.",
+   "choices": [
+    "um mês",
+    "uma semana",
+    "três meses",
+    "um ano"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day18",
+   "sourceSentenceId": "pt-b2-day18-s21",
+   "explanationAr": "«Gostei. Uma equipe, um mês, e revisamos junto.» — الكلمة الصحيحة هي «um mês»."
+  },
+  {
+   "id": "pt-b2-final-day18-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Justo. Então me digam o que precisaria estar escrito para vocês confiarem.",
+   "sentencePt": "Justo. Então me digam o que precisaria estar escrito para vocês confiarem.",
+   "choices": [
+    "قد أتأخر قليلاً.",
+    "أنا على استعداد لتقديم أي توضيح.",
+    "كلام عادل. إذن أخبروني بما يجب أن يكون مكتوباً حتى تثقوا.",
+    "خلاصة القول، بقي نقطتان للإغلاق."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day18",
+   "sourceSentenceId": "pt-b2-day18-s15",
+   "explanationAr": "«Justo. Então me digam o que precisaria estar escrito para vocês confiarem.» معناها «كلام عادل. إذن أخبروني بما يجب أن يكون مكتوباً حتى تثقوا.»."
+  },
+  {
+   "id": "pt-b2-final-day19-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Hoje vou falar de três pontos: o problema, a proposta e o custo.",
+   "sentencePt": "Hoje vou falar de três pontos: o problema, a proposta e o custo.",
+   "choices": [
+    "سأتحدث اليوم عن ثلاث نقاط: المشكلة، المقترح، والتكلفة.",
+    "إذن المشكلة ليست المكتب. المشكلة أن لا أحد اتفق على قواعد.",
+    "درست قليلاً، ونتيجة لذلك كانت الدرجة منخفضة.",
+    "في هذه الحالة أحمله إلى الفريق."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day19",
+   "sourceSentenceId": "pt-b2-day19-s01",
+   "explanationAr": "«Hoje vou falar de três pontos: o problema, a proposta e o custo.» معناها «سأتحدث اليوم عن ثلاث نقاط: المشكلة، المقترح، والتكلفة.»."
+  },
+  {
+   "id": "pt-b2-final-day19-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se a gente reduzir o prazo pela metade, o cliente volta.",
+   "sentencePt": "Se a gente reduzir o prazo pela metade, o cliente volta.",
+   "choices": [
+    "ما كنت قلت ذلك لو علمت أنه كان هناك.",
+    "أجد صعوبة في أن يقلع القطار في موعده مع هذا المطر.",
+    "دبّر أمره وحلّ كل شيء.",
+    "إذا خفّضنا المدة إلى النصف، يعود العميل."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day19",
+   "sourceSentenceId": "pt-b2-day19-s06",
+   "explanationAr": "«Se a gente reduzir o prazo pela metade, o cliente volta.» معناها «إذا خفّضنا المدة إلى النصف، يعود العميل.»."
+  },
+  {
+   "id": "pt-b2-final-day19-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Para ____, são três decisões que precisamos tomar hoje.",
+   "sentencePt": "Para ____, são três decisões que precisamos tomar hoje.",
+   "choices": [
+    "repetir",
+    "explicar",
+    "adiar",
+    "resumir"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day19",
+   "sourceSentenceId": "pt-b2-day19-s08",
+   "explanationAr": "«Para resumir, são três decisões que precisamos tomar hoje.» — الكلمة الصحيحة هي «resumir»."
+  },
+  {
+   "id": "pt-b2-final-day19-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Como vocês podem ver no gráfico, as vendas caíram no último trimestre.",
+   "sentencePt": "Como vocês podem ver no gráfico, as vendas caíram no último trimestre.",
+   "choices": [
+    "تلقّيت عرضاً أرخص بثلاثين بالمئة.",
+    "يعتمد على أن تقرر اليوم.",
+    "لو كنت علمت لجئت أبكر.",
+    "كما ترون في الرسم البياني، انخفضت المبيعات في الربع الأخير."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day19",
+   "sourceSentenceId": "pt-b2-day19-s03",
+   "explanationAr": "«Como vocês podem ver no gráfico, as vendas caíram no último trimestre.» معناها «كما ترون في الرسم البياني، انخفضت المبيعات في الربع الأخير.»."
+  },
+  {
+   "id": "pt-b2-final-day19-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "O ponto principal é este: perdemos clientes ____ na entrega.",
+   "sentencePt": "O ponto principal é este: perdemos clientes ____ na entrega.",
+   "choices": [
+    "apesar da demora",
+    "antes da entrega",
+    "por causa da demora",
+    "sem a entrega"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day19",
+   "sourceSentenceId": "pt-b2-day19-s04",
+   "explanationAr": "«O ponto principal é este: perdemos clientes por causa da demora na entrega.» — الكلمة الصحيحة هي «por causa da demora»."
+  },
+  {
+   "id": "pt-b2-final-day20-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ seja melhor esperar mais uma semana.",
+   "sentencePt": "____ seja melhor esperar mais uma semana.",
+   "choices": [
+    "Talvez",
+    "Nunca",
+    "Já",
+    "Certamente"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day20",
+   "sourceSentenceId": "pt-b2-day20-s09",
+   "explanationAr": "«Talvez seja melhor esperar mais uma semana.» — الكلمة الصحيحة هي «Talvez»."
+  },
+  {
+   "id": "pt-b2-final-day20-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Fico feliz que você tenha aceitado.",
+   "sentencePt": "Fico feliz que você tenha aceitado.",
+   "choices": [
+    "لو كنت علمت لجئت أبكر.",
+    "يسعدني أنك قبلت.",
+    "قال إنه سيصل في الثامنة، لكنه لم يأت.",
+    "سيُوقَّع العقد غداً."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day20",
+   "sourceSentenceId": "pt-b2-day20-s07",
+   "explanationAr": "«Fico feliz que você tenha aceitado.» معناها «يسعدني أنك قبلت.»."
+  },
+  {
+   "id": "pt-b2-final-day20-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Tomara que o tempo melhore amanhã.",
+   "sentencePt": "Tomara que o tempo melhore amanhã.",
+   "choices": [
+    "أتمنى أن يتحسّن الطقس غداً.",
+    "عشرة بالمئة لا تحلّ مشكلتي.",
+    "لم يخبرني أحد أن الموعد تغيّر.",
+    "أعلم. ولو أنني استمعت أبكر، كذلك."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day20",
+   "sourceSentenceId": "pt-b2-day20-s05",
+   "explanationAr": "«Tomara que o tempo melhore amanhã.» معناها «أتمنى أن يتحسّن الطقس غداً.»."
+  },
+  {
+   "id": "pt-b2-final-day20-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Não acredito que a gente ____ terminar hoje.",
+   "sentencePt": "Não acredito que a gente ____ terminar hoje.",
+   "choices": [
+    "conseguiria",
+    "consegue",
+    "conseguiu",
+    "consiga"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day20",
+   "sourceSentenceId": "pt-b2-day20-s04",
+   "explanationAr": "«Não acredito que a gente consiga terminar hoje.» — الكلمة الصحيحة هي «consiga»."
+  },
+  {
+   "id": "pt-b2-final-day20-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Duvido que ele chegue antes das nove.",
+   "sentencePt": "Duvido que ele chegue antes das nove.",
+   "choices": [
+    "أشك في أنه يصل قبل التاسعة.",
+    "ما كان شيء من هذا ليحدث لو كنت هنا.",
+    "يغيّر جزئياً. الفكرة أن تُنشر الورديات قبل أسبوعين.",
+    "ربما توجد شركة تأجير أخرى مفتوحة يوم السبت."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day20",
+   "sourceSentenceId": "pt-b2-day20-s01",
+   "explanationAr": "«Duvido que ele chegue antes das nove.» معناها «أشك في أنه يصل قبل التاسعة.»."
+  },
+  {
+   "id": "pt-b2-final-day21-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O cliente disse que ia pensar e ligava depois.",
+   "sentencePt": "O cliente disse que ia pensar e ligava depois.",
+   "choices": [
+    "أكره أن يقاطعني أحد عندما أتحدّث.",
+    "أؤكد بموجب هذا اجتماعنا.",
+    "قال العميل إنه سيفكّر ويتصل لاحقاً.",
+    "كنت على وشك الخروج عندما اتصلت."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day21",
+   "sourceSentenceId": "pt-b2-day21-s09",
+   "explanationAr": "«O cliente disse que ia pensar e ligava depois.» معناها «قال العميل إنه سيفكّر ويتصل لاحقاً.»."
+  },
+  {
+   "id": "pt-b2-final-day21-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ela perguntou ____ a gente já tinha decidido.",
+   "sentencePt": "Ela perguntou ____ a gente já tinha decidido.",
+   "choices": [
+    "que",
+    "quando",
+    "quanto",
+    "se"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day21",
+   "sourceSentenceId": "pt-b2-day21-s02",
+   "explanationAr": "«Ela perguntou se a gente já tinha decidido.» — الكلمة الصحيحة هي «se»."
+  },
+  {
+   "id": "pt-b2-final-day21-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ele disse que ia chegar às oito, mas não veio.",
+   "sentencePt": "Ele disse que ia chegar às oito, mas não veio.",
+   "choices": [
+    "قيل في الاجتماع إن الميزانية لا تتغيّر.",
+    "أقبل. وإن طلب العميل تاريخاً لا نستطيع الوفاء به؟",
+    "من المؤسف أننا تركناه إلى آخر لحظة.",
+    "قال إنه سيصل في الثامنة، لكنه لم يأت."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day21",
+   "sourceSentenceId": "pt-b2-day21-s01",
+   "explanationAr": "«Ele disse que ia chegar às oito, mas não veio.» معناها «قال إنه سيصل في الثامنة، لكنه لم يأت.»."
+  },
+  {
+   "id": "pt-b2-final-day21-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O gerente pediu que eu enviasse o relatório hoje.",
+   "sentencePt": "O gerente pediu que eu enviasse o relatório hoje.",
+   "choices": [
+    "لن نقرر إلا بعد أن تعود.",
+    "طلب المدير أن أرسل التقرير اليوم.",
+    "شكراً على انتباهكم. يمكننا الانتقال إلى الأسئلة.",
+    "قل لي الحقيقة حتى لو آلمت."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day21",
+   "sourceSentenceId": "pt-b2-day21-s03",
+   "explanationAr": "«O gerente pediu que eu enviasse o relatório hoje.» معناها «طلب المدير أن أرسل التقرير اليوم.»."
+  },
+  {
+   "id": "pt-b2-final-day21-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ninguém me contou que a data ____.",
+   "sentencePt": "Ninguém me contou que a data ____.",
+   "choices": [
+    "tinha mudado",
+    "mudou",
+    "mudaria",
+    "mudava"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day21",
+   "sourceSentenceId": "pt-b2-day21-s10",
+   "explanationAr": "«Ninguém me contou que a data tinha mudado.» — الكلمة الصحيحة هي «tinha mudado»."
+  },
+  {
+   "id": "pt-b2-final-day22-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se eu tivesse tempo, teria ido com você.",
+   "sentencePt": "Se eu tivesse tempo, teria ido com você.",
+   "choices": [
+    "أتمنى أن تحصل على الوظيفة.",
+    "لو كان لديّ وقت، لكنت ذهبت معك.",
+    "قالوا إنهم يثقون بالمشروع، لكنهم لم يعودوا يثقون بالجدول الزمني.",
+    "توقفت عن التدخين العام الماضي."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day22",
+   "sourceSentenceId": "pt-b2-day22-s01",
+   "explanationAr": "«Se eu tivesse tempo, teria ido com você.» معناها «لو كان لديّ وقت، لكنت ذهبت معك.»."
+  },
+  {
+   "id": "pt-b2-final-day22-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Eu não teria dito isso se ____ que ele estava ali.",
+   "sentencePt": "Eu não teria dito isso se ____ que ele estava ali.",
+   "choices": [
+    "soubesse",
+    "saberia",
+    "sabia",
+    "soube"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day22",
+   "sourceSentenceId": "pt-b2-day22-s10",
+   "explanationAr": "«Eu não teria dito isso se soubesse que ele estava ali.» — الكلمة الصحيحة هي «soubesse»."
+  },
+  {
+   "id": "pt-b2-final-day22-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A gente não teria perdido o voo se o trânsito estivesse melhor.",
+   "sentencePt": "A gente não teria perdido o voo se o trânsito estivesse melhor.",
+   "choices": [
+    "ارتفع السعر، لذلك سننتظر.",
+    "قل لي الحقيقة حتى لو آلمت.",
+    "انتهيت للتو من إرسال البريد إلى العميل.",
+    "ما كنا لنفوّت الطائرة لو كان الزحام أخفّ."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day22",
+   "sourceSentenceId": "pt-b2-day22-s05",
+   "explanationAr": "«A gente não teria perdido o voo se o trânsito estivesse melhor.» معناها «ما كنا لنفوّت الطائرة لو كان الزحام أخفّ.»."
+  },
+  {
+   "id": "pt-b2-final-day22-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Se ele ____, teria passado na prova.",
+   "sentencePt": "Se ele ____, teria passado na prova.",
+   "choices": [
+    "tinha estudado",
+    "estudou",
+    "estudasse",
+    "tivesse estudado"
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day22",
+   "sourceSentenceId": "pt-b2-day22-s04",
+   "explanationAr": "«Se ele tivesse estudado, teria passado na prova.» — الكلمة الصحيحة هي «tivesse estudado»."
+  },
+  {
+   "id": "pt-b2-final-day22-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se não chovesse tanto, a obra já estaria pronta.",
+   "sentencePt": "Se não chovesse tanto, a obra já estaria pronta.",
+   "choices": [
+    "لديها طريقة في الكلام تقنع أي أحد.",
+    "أتمنى ألا يتأخروا مرة أخرى.",
+    "مؤكد. هناك سيارة للسبت والأحد.",
+    "لو لم تمطر بهذه الكثرة، لكان العمل جاهزاً."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day22",
+   "sourceSentenceId": "pt-b2-day22-s09",
+   "explanationAr": "«Se não chovesse tanto, a obra já estaria pronta.» معناها «لو لم تمطر بهذه الكثرة، لكان العمل جاهزاً.»."
+  },
+  {
+   "id": "pt-b2-final-day23-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Enquanto você ____ fora, eu cuido de tudo.",
+   "sentencePt": "Enquanto você ____ fora, eu cuido de tudo.",
+   "choices": [
+    "está",
+    "estaria",
+    "estiver",
+    "esteve"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day23",
+   "sourceSentenceId": "pt-b2-day23-s06",
+   "explanationAr": "«Enquanto você estiver fora, eu cuido de tudo.» — الكلمة الصحيحة هي «estiver»."
+  },
+  {
+   "id": "pt-b2-final-day23-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Se ____ tempo, a gente passa aí amanhã.",
+   "sentencePt": "Se ____ tempo, a gente passa aí amanhã.",
+   "choices": [
+    "der",
+    "dá",
+    "deu",
+    "daria"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day23",
+   "sourceSentenceId": "pt-b2-day23-s03",
+   "explanationAr": "«Se der tempo, a gente passa aí amanhã.» — الكلمة الصحيحة هي «der»."
+  },
+  {
+   "id": "pt-b2-final-day23-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Quem quiser ficar, pode ficar.",
+   "sentencePt": "Quem quiser ficar, pode ficar.",
+   "choices": [
+    "من يريد البقاء، فليبقَ.",
+    "لم أنم جيداً، ولهذا أنا بطيء اليوم.",
+    "ستكون. وغداً أبدأ الكتابة مبكراً، من المكتب.",
+    "إذن سأعتذر. في اجتماع الاثنين، أمام الجميع."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day23",
+   "sourceSentenceId": "pt-b2-day23-s04",
+   "explanationAr": "«Quem quiser ficar, pode ficar.» معناها «من يريد البقاء، فليبقَ.»."
+  },
+  {
+   "id": "pt-b2-final-day23-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Quando você chegar, o portão já vai estar aberto.",
+   "sentencePt": "Quando você chegar, o portão já vai estar aberto.",
+   "choices": [
+    "الشخص الذي تحدّثت معه لم يكن يعرف شيئاً.",
+    "هذا أستطيع كتابته.",
+    "عندما تصل، ستكون البوابة مفتوحة.",
+    "عادةً أصل مبكراً أيام الاثنين."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day23",
+   "sourceSentenceId": "pt-b2-day23-s01",
+   "explanationAr": "«Quando você chegar, o portão já vai estar aberto.» معناها «عندما تصل، ستكون البوابة مفتوحة.»."
+  },
+  {
+   "id": "pt-b2-final-day23-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Assim que o pagamento cair, eu começo a obra.",
+   "sentencePt": "Assim que o pagamento cair, eu começo a obra.",
+   "choices": [
+    "عندما رأيته أدركت أنني كنت قد رأيته في مكان آخر.",
+    "بمجرد أن يصل الدفع، أبدأ العمل.",
+    "سأرسلها قبل السادسة. وشكراً لأنك كنتِ صريحة معي.",
+    "طلب المدير أن أرسل التقرير اليوم."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day23",
+   "sourceSentenceId": "pt-b2-day23-s07",
+   "explanationAr": "«Assim que o pagamento cair, eu começo a obra.» معناها «بمجرد أن يصل الدفع، أبدأ العمل.»."
+  },
+  {
+   "id": "pt-b2-final-day24-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Aí eu pago uma multa por dia de atraso. Coloco isso no contrato.",
+   "sentencePt": "Aí eu pago uma multa por dia de atraso. Coloco isso no contrato.",
+   "choices": [
+    "والعام القادم؟ ماذا تريدين أن يكون مختلفاً؟",
+    "حينها أدفع غرامة عن كل يوم تأخير. أضع ذلك في العقد.",
+    "أُلغيت الجلسة لعدم اكتمال النصاب.",
+    "جزئياً. الضمانات الثلاثة نُفّذت، لكن الموعد النهائي لم يُحترم."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day24",
+   "sourceSentenceId": "pt-b2-day24-s21",
+   "explanationAr": "«Aí eu pago uma multa por dia de atraso. Coloco isso no contrato.» معناها «حينها أدفع غرامة عن كل يوم تأخير. أضع ذلك في العقد.»."
+  },
+  {
+   "id": "pt-b2-final-day24-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Isso muda a conversa. Podemos dividir a entrega em duas fases.",
+   "sentencePt": "Isso muda a conversa. Podemos dividir a entrega em duas fases.",
+   "choices": [
+    "نُعلمكم أن الموعد النهائي ينتهي في الثلاثين من يونيو.",
+    "هذا يغيّر الحديث. يمكننا تقسيم التسليم على مرحلتين.",
+    "يا للارتياح. إذن الخطة قائمة.",
+    "أتمنى ألا يتأخروا مرة أخرى."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day24",
+   "sourceSentenceId": "pt-b2-day24-s17",
+   "explanationAr": "«Isso muda a conversa. Podemos dividir a entrega em duas fases.» معناها «هذا يغيّر الحديث. يمكننا تقسيم التسليم على مرحلتين.»."
+  },
+  {
+   "id": "pt-b2-final-day24-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "E não estou pedindo o mesmo preço de antes. Posso baixar dez por cento.",
+   "sentencePt": "E não estou pedindo o mesmo preço de antes. Posso baixar dez por cento.",
+   "choices": [
+    "عمر... اتصلوا بي الآن من شركة تأجير السيارات.",
+    "حتى لو أخطأنا، نتعلم.",
+    "القرارات تُسجّل. كل ما يُتفق عليه في اجتماع يُكتب في اليوم نفسه.",
+    "ولا أطلب السعر السابق نفسه. أستطيع التخفيض عشرة بالمئة."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day24",
+   "sourceSentenceId": "pt-b2-day24-s13",
+   "explanationAr": "«E não estou pedindo o mesmo preço de antes. Posso baixar dez por cento.» معناها «ولا أطلب السعر السابق نفسه. أستطيع التخفيض عشرة بالمئة.»."
+  },
+  {
+   "id": "pt-b2-final-day24-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Mais duas empresas. Mas nenhuma aceitou ____.",
+   "sentencePt": "Mais duas empresas. Mas nenhuma aceitou ____.",
+   "choices": [
+    "a multa",
+    "o desconto",
+    "o preço",
+    "o prazo"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day24",
+   "sourceSentenceId": "pt-b2-day24-s26",
+   "explanationAr": "«Mais duas empresas. Mas nenhuma aceitou a multa.» — الكلمة الصحيحة هي «a multa»."
+  },
+  {
+   "id": "pt-b2-final-day24-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Meu orçamento acaba em ____. Não posso passar disso.",
+   "sentencePt": "Meu orçamento acaba em ____. Não posso passar disso.",
+   "choices": [
+    "março",
+    "junho",
+    "janeiro",
+    "dezembro"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day24",
+   "sourceSentenceId": "pt-b2-day24-s16",
+   "explanationAr": "«Meu orçamento acaba em março. Não posso passar disso.» — الكلمة الصحيحة هي «março»."
+  },
+  {
+   "id": "pt-b2-final-day25-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Esse problema pode ser resolvido em uma reunião.",
+   "sentencePt": "Esse problema pode ser resolvido em uma reunião.",
+   "choices": [
+    "يمكن حلّ هذه المشكلة في اجتماع واحد.",
+    "لو كنت أخبرتني لما خرجت.",
+    "حينها نحدد اجتماعاً معهم ونعرض الأرقام.",
+    "لم يكن قد نام جيداً، ولهذا كان صامتاً هكذا."
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day25",
+   "sourceSentenceId": "pt-b2-day25-s06",
+   "explanationAr": "«Esse problema pode ser resolvido em uma reunião.» معناها «يمكن حلّ هذه المشكلة في اجتماع واحد.»."
+  },
+  {
+   "id": "pt-b2-final-day25-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "A proposta foi recusada por dois motivos.",
+   "sentencePt": "A proposta foi recusada por dois motivos.",
+   "choices": [
+    "لم يخبرني أحد أن الموعد تغيّر.",
+    "رُفض المقترح لسببين.",
+    "نُعلمكم أن الموعد النهائي ينتهي في الثلاثين من يونيو.",
+    "من المؤسف أننا تركناه إلى آخر لحظة."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day25",
+   "sourceSentenceId": "pt-b2-day25-s04",
+   "explanationAr": "«A proposta foi recusada por dois motivos.» معناها «رُفض المقترح لسببين.»."
+  },
+  {
+   "id": "pt-b2-final-day25-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ainda não foi ____ quem vai liderar o projeto.",
+   "sentencePt": "Ainda não foi ____ quem vai liderar o projeto.",
+   "choices": [
+    "decisão",
+    "decidir",
+    "decidido",
+    "decidindo"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day25",
+   "sourceSentenceId": "pt-b2-day25-s02",
+   "explanationAr": "«Ainda não foi decidido quem vai liderar o projeto.» — الكلمة الصحيحة هي «decidido»."
+  },
+  {
+   "id": "pt-b2-final-day25-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O contrato foi assinado ontem à tarde.",
+   "sentencePt": "O contrato foi assinado ontem à tarde.",
+   "choices": [
+    "أتمنى أن تحصل على الوظيفة.",
+    "وُقّع العقد أمس بعد الظهر.",
+    "حينها أدفع غرامة عن كل يوم تأخير. أضع ذلك في العقد.",
+    "أُلغيت الجلسة لعدم اكتمال النصاب."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day25",
+   "sourceSentenceId": "pt-b2-day25-s01",
+   "explanationAr": "«O contrato foi assinado ontem à tarde.» معناها «وُقّع العقد أمس بعد الظهر.»."
+  },
+  {
+   "id": "pt-b2-final-day25-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "O prazo foi alterado sem que ninguém ____.",
+   "sentencePt": "O prazo foi alterado sem que ninguém ____.",
+   "choices": [
+    "seja avisado",
+    "fosse avisado",
+    "seria avisado",
+    "foi avisado"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day25",
+   "sourceSentenceId": "pt-b2-day25-s05",
+   "explanationAr": "«O prazo foi alterado sem que ninguém fosse avisado.» — الكلمة الصحيحة هي «fosse avisado»."
+  },
+  {
+   "id": "pt-b2-final-day26-q01",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Foi ele quem me contou a novidade.",
+   "sentencePt": "Foi ele quem me contou a novidade.",
+   "choices": [
+    "حذّرت من أن ذلك سيسبّب مشكلة.",
+    "هو من أخبرني بالخبر.",
+    "لو كان أرخص، لاشتريت في الحال.",
+    "بُني المبنى عام 1970."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day26",
+   "sourceSentenceId": "pt-b2-day26-s09",
+   "explanationAr": "«Foi ele quem me contou a novidade.» معناها «هو من أخبرني بالخبر.»."
+  },
+  {
+   "id": "pt-b2-final-day26-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O cliente cujo contrato venceu ainda não respondeu.",
+   "sentencePt": "O cliente cujo contrato venceu ainda não respondeu.",
+   "choices": [
+    "قيل في الاجتماع إن الميزانية لا تتغيّر.",
+    "العميل الذي انتهى عقده لم يردّ بعد.",
+    "أشك في أن تقبل هذا العرض.",
+    "ستكون. وغداً أبدأ الكتابة مبكراً، من المكتب."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day26",
+   "sourceSentenceId": "pt-b2-day26-s01",
+   "explanationAr": "«O cliente cujo contrato venceu ainda não respondeu.» معناها «العميل الذي انتهى عقده لم يردّ بعد.»."
+  },
+  {
+   "id": "pt-b2-final-day26-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "O cliente ____ contrato venceu ainda não respondeu.",
+   "sentencePt": "O cliente ____ contrato venceu ainda não respondeu.",
+   "choices": [
+    "onde",
+    "quem",
+    "cujo",
+    "que"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day26",
+   "sourceSentenceId": "pt-b2-day26-s01",
+   "explanationAr": "«O cliente cujo contrato venceu ainda não respondeu.» — الكلمة الصحيحة هي «cujo»."
+  },
+  {
+   "id": "pt-b2-final-day26-q04",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "A empresa ____ eu trabalho fica longe daqui.",
+   "sentencePt": "A empresa ____ eu trabalho fica longe daqui.",
+   "choices": [
+    "quem",
+    "onde",
+    "que",
+    "cujo"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day26",
+   "sourceSentenceId": "pt-b2-day26-s04",
+   "explanationAr": "«A empresa onde eu trabalho fica longe daqui.» — الكلمة الصحيحة هي «onde»."
+  },
+  {
+   "id": "pt-b2-final-day26-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Esse é o motivo pelo qual a gente mudou o plano.",
+   "sentencePt": "Esse é o motivo pelo qual a gente mudou o plano.",
+   "choices": [
+    "مع أن السعر ارتفع، فإن الطلب مستمر.",
+    "هذا لم أكن أعرفه.",
+    "هل تظن أن الإدارة تقبل؟",
+    "هذا هو السبب الذي من أجله غيّرنا الخطة."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day26",
+   "sourceSentenceId": "pt-b2-day26-s03",
+   "explanationAr": "«Esse é o motivo pelo qual a gente mudou o plano.» معناها «هذا هو السبب الذي من أجله غيّرنا الخطة.»."
+  },
+  {
+   "id": "pt-b2-final-day27-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ele ____ reclamando do horário.",
+   "sentencePt": "Ele ____ reclamando do horário.",
+   "choices": [
+    "está",
+    "acaba",
+    "vive",
+    "deixa"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day27",
+   "sourceSentenceId": "pt-b2-day27-s07",
+   "explanationAr": "«Ele vive reclamando do horário.» — الكلمة الصحيحة هي «vive»."
+  },
+  {
+   "id": "pt-b2-final-day27-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Acabei de enviar o e-mail para o cliente.",
+   "sentencePt": "Acabei de enviar o e-mail para o cliente.",
+   "choices": [
+    "هذا أستطيع كتابته.",
+    "انتهيت للتو من إرسال البريد إلى العميل.",
+    "لم يُحسم بعد من سيقود المشروع.",
+    "من يريد البقاء، فليبقَ."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day27",
+   "sourceSentenceId": "pt-b2-day27-s01",
+   "explanationAr": "«Acabei de enviar o e-mail para o cliente.» معناها «انتهيت للتو من إرسال البريد إلى العميل.»."
+  },
+  {
+   "id": "pt-b2-final-day27-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Terminei por aceitar a proposta deles.",
+   "sentencePt": "Terminei por aceitar a proposta deles.",
+   "choices": [
+    "تأخرنا بسبب الزحام، لكننا وصلنا.",
+    "بهذا أستطيع أن أقدّمه للإدارة.",
+    "انتهى بي الأمر إلى قبول عرضهم.",
+    "وإن ذهبنا بالحافلة واستأجرنا سيارة هناك؟"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day27",
+   "sourceSentenceId": "pt-b2-day27-s09",
+   "explanationAr": "«Terminei por aceitar a proposta deles.» معناها «انتهى بي الأمر إلى قبول عرضهم.»."
+  },
+  {
+   "id": "pt-b2-final-day27-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Venho tentando falar com ele desde segunda.",
+   "sentencePt": "Venho tentando falar com ele desde segunda.",
+   "choices": [
+    "اتفقنا. أبدأ أنا: تقرير نوفمبر خرج برقمين خاطئين.",
+    "أحاول التحدّث معه منذ الاثنين.",
+    "سأحاول حتى لو لم يساعدني أحد.",
+    "في يناير تكون حركة الطريق هادئة دائماً. سيسير كل شيء على ما يرام."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day27",
+   "sourceSentenceId": "pt-b2-day27-s05",
+   "explanationAr": "«Venho tentando falar com ele desde segunda.» معناها «أحاول التحدّث معه منذ الاثنين.»."
+  },
+  {
+   "id": "pt-b2-final-day27-q05",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____ chegar cedo nas segundas.",
+   "sentencePt": "____ chegar cedo nas segundas.",
+   "choices": [
+    "Costumo",
+    "Deixei",
+    "Acabei",
+    "Voltei"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day27",
+   "sourceSentenceId": "pt-b2-day27-s02",
+   "explanationAr": "«Costumo chegar cedo nas segundas.» — الكلمة الصحيحة هي «Costumo»."
+  },
+  {
+   "id": "pt-b2-final-day28-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____, os resultados melhoraram.",
+   "sentencePt": "____, os resultados melhoraram.",
+   "choices": [
+    "No entanto",
+    "Além disso",
+    "Portanto",
+    "Ou seja"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day28",
+   "sourceSentenceId": "pt-b2-day28-s03",
+   "explanationAr": "«No entanto, os resultados melhoraram.» — الكلمة الصحيحة هي «No entanto»."
+  },
+  {
+   "id": "pt-b2-final-day28-q02",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Além disso, o custo subiu muito no último ano.",
+   "sentencePt": "Além disso, o custo subiu muito no último ano.",
+   "choices": [
+    "الكتاب الذي أعرتني إياه رائع.",
+    "إضافة إلى ذلك، ارتفعت التكلفة كثيراً في العام الماضي.",
+    "لهذا أطلبه من جديد، ولهذا أريد توقيعك في الأسفل.",
+    "سأبقى هنا حتى تعود."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day28",
+   "sourceSentenceId": "pt-b2-day28-s02",
+   "explanationAr": "«Além disso, o custo subiu muito no último ano.» معناها «إضافة إلى ذلك، ارتفعت التكلفة كثيراً في العام الماضي.»."
+  },
+  {
+   "id": "pt-b2-final-day28-q03",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "____, a gente ganhou tempo e perdeu gente.",
+   "sentencePt": "____, a gente ganhou tempo e perdeu gente.",
+   "choices": [
+    "Ou seja",
+    "Mesmo assim",
+    "No entanto",
+    "Em primeiro lugar"
+   ],
+   "correctIndex": 0,
+   "sourceItemId": "pt-b2-day28",
+   "sourceSentenceId": "pt-b2-day28-s05",
+   "explanationAr": "«Ou seja, a gente ganhou tempo e perdeu gente.» — الكلمة الصحيحة هي «Ou seja»."
+  },
+  {
+   "id": "pt-b2-final-day28-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Mesmo assim, vale a pena tentar mais um mês.",
+   "sentencePt": "Mesmo assim, vale a pena tentar mais um mês.",
+   "choices": [
+    "تأخرنا بسبب الزحام، لكننا وصلنا.",
+    "ومع ذلك، يستحق الأمر المحاولة شهراً آخر.",
+    "وعدوا بأربعة أسابيع.",
+    "لم يخبرني أحد أن الموعد تغيّر."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day28",
+   "sourceSentenceId": "pt-b2-day28-s07",
+   "explanationAr": "«Mesmo assim, vale a pena tentar mais um mês.» معناها «ومع ذلك، يستحق الأمر المحاولة شهراً آخر.»."
+  },
+  {
+   "id": "pt-b2-final-day28-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Portanto, a decisão não pode ser tomada hoje.",
+   "sentencePt": "Portanto, a decisão não pode ser tomada hoje.",
+   "choices": [
+    "نبدأ. أوقّع على ما كتبناه، وأحمله إلى الفريق الاثنين.",
+    "ما كنت لأقول ذلك لو علمت أنها كانت هناك.",
+    "لذلك، لا يمكن اتخاذ القرار اليوم.",
+    "أشك في أنه يصل قبل التاسعة."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day28",
+   "sourceSentenceId": "pt-b2-day28-s06",
+   "explanationAr": "«Portanto, a decisão não pode ser tomada hoje.» معناها «لذلك، لا يمكن اتخاذ القرار اليوم.»."
+  },
+  {
+   "id": "pt-b2-final-day29-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ele insistiu ____ fazer tudo sozinho.",
+   "sentencePt": "Ele insistiu ____ fazer tudo sozinho.",
+   "choices": [
+    "de",
+    "em",
+    "por",
+    "com"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day29",
+   "sourceSentenceId": "pt-b2-day29-s02",
+   "explanationAr": "«Ele insistiu em fazer tudo sozinho.» — الكلمة الصحيحة هي «em»."
+  },
+  {
+   "id": "pt-b2-final-day29-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Ele se esqueceu ____ avisar o cliente.",
+   "sentencePt": "Ele se esqueceu ____ avisar o cliente.",
+   "choices": [
+    "com",
+    "de",
+    "em",
+    "por"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day29",
+   "sourceSentenceId": "pt-b2-day29-s06",
+   "explanationAr": "«Ele se esqueceu de avisar o cliente.» — الكلمة الصحيحة هي «de»."
+  },
+  {
+   "id": "pt-b2-final-day29-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Depende de você decidir hoje.",
+   "sentencePt": "Depende de você decidir hoje.",
+   "choices": [
+    "ضع هذا هنا ولا تحرّك شيئاً بعد ذلك.",
+    "أجد صعوبة في أن يقلع القطار في موعده مع هذا المطر.",
+    "يعتمد على أن تقرر اليوم.",
+    "شكراً لحضورك. العقد جاهز، ولم يبقَ إلا توقيعك."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day29",
+   "sourceSentenceId": "pt-b2-day29-s01",
+   "explanationAr": "«Depende de você decidir hoje.» معناها «يعتمد على أن تقرر اليوم.»."
+  },
+  {
+   "id": "pt-b2-final-day29-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Ninguém se opôs à mudança do horário.",
+   "sentencePt": "Ninguém se opôs à mudança do horário.",
+   "choices": [
+    "والعام القادم؟ ماذا تريدين أن يكون مختلفاً؟",
+    "لم يعترض أحد على تغيير الموعد.",
+    "كنت أريدك أن تأتي معي.",
+    "المستند الذي طلبته على مكتبك."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day29",
+   "sourceSentenceId": "pt-b2-day29-s10",
+   "explanationAr": "«Ninguém se opôs à mudança do horário.» معناها «لم يعترض أحد على تغيير الموعد.»."
+  },
+  {
+   "id": "pt-b2-final-day29-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Assisti à reunião inteira sem falar nada.",
+   "sentencePt": "Assisti à reunião inteira sem falar nada.",
+   "choices": [
+    "ونؤكد هاتفياً في اليوم السابق. اتفقنا!",
+    "خلاصة القول، بقي نقطتان للإغلاق.",
+    "حضرت الاجتماع كله دون أن أقول شيئاً.",
+    "عادةً أصل مبكراً أيام الاثنين."
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day29",
+   "sourceSentenceId": "pt-b2-day29-s05",
+   "explanationAr": "«Assisti à reunião inteira sem falar nada.» معناها «حضرت الاجتماع كله دون أن أقول شيئاً.»."
+  },
+  {
+   "id": "pt-b2-final-day30-q01",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Quero que a gente cresça ____ no caminho. Isso, para mim, é o teste.",
+   "sentencePt": "Quero que a gente cresça ____ no caminho. Isso, para mim, é o teste.",
+   "choices": [
+    "sem ganhar nada",
+    "sem perder ninguém",
+    "sem crescer mais",
+    "sem abrir novas lojas"
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day30",
+   "sourceSentenceId": "pt-b2-day30-s30",
+   "explanationAr": "«Quero que a gente cresça sem perder ninguém no caminho. Isso, para mim, é o teste.» — الكلمة الصحيحة هي «sem perder ninguém»."
+  },
+  {
+   "id": "pt-b2-final-day30-q02",
+   "revision": "1",
+   "type": "cloze",
+   "prompt": "Complete a frase com a palavra que falta.",
+   "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+   "sentenceEn": "Disseram que confiavam no projeto, mas que não confiavam mais ____.",
+   "sentencePt": "Disseram que confiavam no projeto, mas que não confiavam mais ____.",
+   "choices": [
+    "no contrato",
+    "na empresa",
+    "no calendário",
+    "no projeto"
+   ],
+   "correctIndex": 2,
+   "sourceItemId": "pt-b2-day30",
+   "sourceSentenceId": "pt-b2-day30-s06",
+   "explanationAr": "«Disseram que confiavam no projeto, mas que não confiavam mais no calendário.» — الكلمة الصحيحة هي «no calendário»."
+  },
+  {
+   "id": "pt-b2-final-day30-q03",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "O terceiro é o mais difícil: quando a gente errar, a gente conta antes de alguém perguntar.",
+   "sentencePt": "O terceiro é o mais difícil: quando a gente errar, a gente conta antes de alguém perguntar.",
+   "choices": [
+    "بمجرد أن تصل، اتصل بي.",
+    "حينها نحدد اجتماعاً معهم ونعرض الأرقام.",
+    "من الممكن أن يكون المتجر مغلقاً اليوم.",
+    "الثالث هو الأصعب: عندما نخطئ، نخبر قبل أن يسأل أحد."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day30",
+   "sourceSentenceId": "pt-b2-day30-s24",
+   "explanationAr": "«O terceiro é o mais difícil: quando a gente errar, a gente conta antes de alguém perguntar.» معناها «الثالث هو الأصعب: عندما نخطئ، نخبر قبل أن يسأل أحد.»."
+  },
+  {
+   "id": "pt-b2-final-day30-q04",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "Se você tivesse feito isso em outubro, a conversa de hoje seria outra.",
+   "sentencePt": "Se você tivesse feito isso em outubro, a conversa de hoje seria outra.",
+   "choices": [
+    "ولا أحد مضطر لتحمّل الزحام خمسة أيام.",
+    "لو فعلت ذلك في أكتوبر، لكان حديث اليوم مختلفاً.",
+    "لا يستحق الإصرار.",
+    "إذن هذا هو ما يصنع الفرق."
+   ],
+   "correctIndex": 1,
+   "sourceItemId": "pt-b2-day30",
+   "sourceSentenceId": "pt-b2-day30-s10",
+   "explanationAr": "«Se você tivesse feito isso em outubro, a conversa de hoje seria outra.» معناها «لو فعلت ذلك في أكتوبر، لكان حديث اليوم مختلفاً.»."
+  },
+  {
+   "id": "pt-b2-final-day30-q05",
+   "revision": "1",
+   "type": "translate",
+   "prompt": "O que significa esta frase em árabe?",
+   "promptAr": "ما معنى هذه الجملة بالعربية؟",
+   "sentenceEn": "As decisões ficam registradas. Tudo o que for combinado numa reunião é escrito no mesmo dia.",
+   "sentencePt": "As decisões ficam registradas. Tudo o que for combinado numa reunião é escrito no mesmo dia.",
+   "choices": [
+    "علينا أن نستمر في الإصرار على هذا.",
+    "ومع ذلك، يستحق الأمر المحاولة شهراً آخر.",
+    "إذن، الاتفاق تمّ.",
+    "القرارات تُسجّل. كل ما يُتفق عليه في اجتماع يُكتب في اليوم نفسه."
+   ],
+   "correctIndex": 3,
+   "sourceItemId": "pt-b2-day30",
+   "sourceSentenceId": "pt-b2-day30-s20",
+   "explanationAr": "«As decisões ficam registradas. Tudo o que for combinado numa reunião é escrito no mesmo dia.» معناها «القرارات تُسجّل. كل ما يُتفق عليه في اجتماع يُكتب في اليوم نفسه.»."
+  }
+ ]
+}
